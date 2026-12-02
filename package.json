@@ -1,6 +1,6 @@
 {
   "name": "format-inspector-lite",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Offline, dependency-free CSV/JSONL format auditing with privacy-minimized reports",
   "type": "module",
   "exports": {
